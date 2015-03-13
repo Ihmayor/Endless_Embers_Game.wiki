@@ -1,9 +1,12 @@
-Welcome to the SENG-301-Game-Folder wiki! We're currently not yet working on the implementation phase of this project but we will start providing more information on it soon. 
+Welcome to the Endless Embers (SENG 301 PROJECT) wiki! 
 
-
-Game Name: Undetermined.
-Status of Development: Gathering Resources.
-Genre: Undetermined. 
+Status of Development: Basic Implementation
+Genre: Fantasy/Medieval. 
 
 Language: Java. 
+================UPDATE MARCH 12,2015================================
+Chosen Menu Screen
+![](https://www.flickr.com/photos/36790450@N04/16592140927/)
 
+Rejected Menu Screen (rejected for missing coherency with other game graphics)
+![](https://www.flickr.com/photos/36790450@N04/16798328072)
